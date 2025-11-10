@@ -5,6 +5,7 @@
 
 
 **ML project for predicting credit card fraud using imbalanced dataset about credit card frauds.**  
+
 This project demonstrates a complete machine learning workflow: data exploration, feature selection, multiple model training, hyperparameter tuning using Optuna and metaheuristic optimization techniques, model evaluation, predictions and interactive deployment via Streamlit.
 
 
@@ -12,7 +13,7 @@ This project demonstrates a complete machine learning workflow: data exploration
 ## Motivation
 
 Credit card fraud prediction system is valuable for banks and their customers. It may protect them from financial loss, reputation damage and trust issues.
-This project demonstrates how data-driven machine learning techniques can support bussiness decision-making and prevent risks associated with possible credit card frauds.
+This project demonstrates how machine learning techniques can support bussiness decision-making and prevent risks associated with possible credit card frauds.
 
 
 
@@ -53,11 +54,11 @@ This project demonstrates how data-driven machine learning techniques can suppor
 
 ### Data Preprocessing
 - Duplicate removal
-- Optinal detection and removal of outliers
+- Optional detection and removal of outliers
 - Standard scaling of numerical features
 - Creating pipeline for data preprocessing
 - Oversampling and undersampling using SMOTE and Tomes links for handling imbalanced dataset
-- Optinal feature selection procedure using SelectKBest
+- Optional feature selection procedure using SelectKBest
 
 ### Model Training & Comparison
 - Models used: Logistic Regression, KNN, SVM, Random Forest, XGBoost, LightGBM, CatBoost, and Neural Network
