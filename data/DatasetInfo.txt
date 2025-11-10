@@ -1,0 +1,2 @@
+Due to GitHub's file size limitation, I have removed dataset csv.
+You can download dataset from Kaggle: https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud
