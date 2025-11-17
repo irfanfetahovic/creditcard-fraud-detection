@@ -17,6 +17,12 @@ This project demonstrates how machine learning techniques can support bussiness 
 
 
 
+## Use Cases
+
+Banks can integrate this system to detect fraudulent transactions in real time, thus reducting financial losses and protecting customer trust.
+
+
+
 ## Features
 
 - **Exploratory Data Analysis (EDA)**:  
@@ -41,6 +47,25 @@ This project demonstrates how machine learning techniques can support bussiness 
   - Users can input single sample or upload CSVs for batch predictions  
   - Displays model information and evaluation for the best (XGBoost) model
   - Visualizes model metrics, PR and ROC curve
+
+
+
+## Key Results
+- Best model: XGBoost without oversampling technique
+  
+  <img src="images/models.png" width="700">
+
+
+- Best model's hyperparameters are obtained using GWO algorithm
+- Best model's evaluation metrics
+    - Accuracy: 1.000
+    - Precision: 0.982
+    - Recall: 0.873
+    - F1 Score: 0.921
+    - PR AUC Score: 0.820
+    - ROC AUC Score: 0.977
+    
+    <img src="images/prcurve.png" width="500"><img src="images/roccurve.png" width="500">
 
 
 

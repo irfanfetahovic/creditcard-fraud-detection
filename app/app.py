@@ -5,6 +5,8 @@ import joblib
 import matplotlib.pyplot as plt
 import seaborn as sns
 import os
+import boto3
+from io import BytesIO
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score, classification_report, ConfusionMatrixDisplay, RocCurveDisplay, roc_auc_score
 from sklearn.metrics import precision_recall_curve, average_precision_score
@@ -12,6 +14,9 @@ from sklearn.pipeline import Pipeline
 from sklearn.compose import ColumnTransformer
 from sklearn.impute import SimpleImputer
 from sklearn.preprocessing import StandardScaler, OneHotEncoder
+
+
+
 
 # PAGE CONFIG
 st.set_page_config(page_title="Credit Card Fraud Detection Dashboard", layout="wide")
@@ -34,12 +39,34 @@ This interactive dashboard lets you:
 """)
 
 # LOAD DEFAULT DATA
+# @st.cache_data
+# def load_data():
+#     df = pd.read_csv(os.path.join(data_path, "creditcard.csv"), encoding='ISO-8859-1')
+#     return df
+
+# df = load_data()
+
+
 @st.cache_data
 def load_data():
-    df = pd.read_csv(os.path.join(data_path, "creditcard.csv"), encoding='ISO-8859-1')
-    return df
+    s3 = boto3.client(
+        "s3",
+        aws_access_key_id=st.secrets["AWS_ACCESS_KEY_ID"],
+        aws_secret_access_key=st.secrets["AWS_SECRET_ACCESS_KEY"],
+        region_name=st.secrets["AWS_DEFAULT_REGION"]
+    )
+
+    obj = s3.get_object(
+        Bucket=st.secrets["S3_BUCKET"],
+        Key=st.secrets["S3_KEY"]
+    )
+
+    return pd.read_csv(BytesIO(obj["Body"].read()))
 
 df = load_data()
+
+
+
 
 
 # LOAD MODELS
