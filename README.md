@@ -117,6 +117,12 @@ Banks can integrate this system to detect fraudulent transactions in real time, 
 
 
 
+## Demo
+Try the interactive Streamlit app for presenting EDA, model comparison, fine tuning and evaluation, and live prediction.
+
+[Streamlit App](https://creditcard-fraud-detection-2fzjydjpymfnappjwntwt9d.streamlit.app/)
+
+
 ## How to Run
 1. Clone the repository:
 
