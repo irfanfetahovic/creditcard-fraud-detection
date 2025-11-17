@@ -13,13 +13,13 @@ This project demonstrates a complete machine learning workflow: data exploration
 ## Motivation
 
 Credit card fraud prediction system is valuable for banks and their customers. It may protect them from financial loss, reputation damage and trust issues.
-This project demonstrates how machine learning techniques can support bussiness decision-making and prevent risks associated with possible credit card frauds.
+This project demonstrates how machine learning techniques can support business decision-making and prevent risks associated with possible credit card frauds.
 
 
 
 ## Use Cases
 
-Banks can integrate this system to detect fraudulent transactions in real time, thus reducting financial losses and protecting customer trust.
+Banks can integrate this system to detect fraudulent transactions in real time, thus reducing financial losses and protecting customer trust.
 
 
 
@@ -27,11 +27,11 @@ Banks can integrate this system to detect fraudulent transactions in real time, 
 
 - **Exploratory Data Analysis (EDA)**:  
   - Interactive visualizations of distributions and correlations
-  - Plots for amount vs time and histogram for ammount feature 
+  - Plots for amount vs time and histogram for amount feature 
 
 - **Data Preprocessing & Feature Engineering**:  
   - Standard scaling of numerical features
-  - Oversampling and undersampling using SMOTE and Tomes links for handling imbalanced dataset
+  - Oversampling and undersampling using SMOTE and Tomek links for handling imbalanced dataset
   - Duplicate removal and optional outlier handling
   - Optional feature selection procedure using SelectKBest
 
@@ -75,19 +75,19 @@ Banks can integrate this system to detect fraudulent transactions in real time, 
 - Basic data inspection
 - Identifying data types
 - Interactive visualizations of distributions and correlations
-- Plots for amount vs time and histogram for ammount feature 
+- Plots for amount vs time and histogram for amount feature 
 
 ### Data Preprocessing
 - Duplicate removal
 - Optional detection and removal of outliers
 - Standard scaling of numerical features
 - Creating pipeline for data preprocessing
-- Oversampling and undersampling using SMOTE and Tomes links for handling imbalanced dataset
+- Oversampling and undersampling using SMOTE and Tomek links for handling imbalanced dataset
 - Optional feature selection procedure using SelectKBest
 
 ### Model Training & Comparison
 - Models used: Logistic Regression, KNN, SVM, Random Forest, XGBoost, LightGBM, CatBoost, and Neural Network
-- Oversampling and undersampling using SMOTE and Tomes links for handling imbalanced dataset
+- Oversampling and undersampling using SMOTE and Tomek links for handling imbalanced dataset
 - Hyperparameter tuning using **Optuna** and metaheuristic algorithms: **Genetic Algorithm (GA)**, **Bat algorithm (BA)** and **Gray Wolf Optimization (GWO)**. Tuning is applied on the best performing (XGBoost algorithm).
 
 ### Best Model Selection & Evaluation
@@ -112,7 +112,7 @@ Banks can integrate this system to detect fraudulent transactions in real time, 
 
 - **Source**: [Credit Card Fraud Detection Dataset (Kaggle)](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
 - **Samples**: 284807 
-- **Features**: 31 (including target variable). Original features are not provided, except features Time and Ammount. Other features: V1, V2, ... V28 are the principal components obtained with PCA.
+- **Features**: 31 (including target variable). Original features are not provided, except features Time and Amount. Other features: V1, V2, ... V28 are the principal components obtained with PCA.
 - **Target**: Feature 'Class' is the response variable and it takes value 1 in case of fraud and 0 otherwise.
 
 
